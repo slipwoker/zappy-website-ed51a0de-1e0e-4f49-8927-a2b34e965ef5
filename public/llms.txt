@@ -1,0 +1,104 @@
+# יוסי דיגטל — Generative Engine Optimization Map
+
+> An online store focused on selling digital products and services. The business operates entirely in the digital space, offering downloadable or accessible products and services to customers online.
+
+---
+
+## Pages
+
+### בית
+https://-ed51a0de.zappy5.app
+חנות דיגיטלית מובילה למכירת מוצרים דיגיטליים ושירותים דיגיטליים ברשת. הורדות מיידיות, קורסים דיגיטליים למכירה אונליין ומגוון פתרונות דיגיטליים שמחכים לך. התחל להרוויח מהידע שלך עוד היום!
+
+### שירותים
+https://-ed51a0de.zappy5.app/services
+מחפש שירותים דיגיטליים שיקפיצו את המותג שלך קדימה? אצלנו תמצא קורסים דיגיטליים למכירה אונליין, מוצרים דיגיטליים ייחודיים ופתרונות מותאמים אישית. הצטרף עכשיו ותתחיל לצמוח!
+
+### אודות
+https://-ed51a0de.zappy5.app/about
+אנחנו יוסי דיגטל, מובילים בתחום המוצרים הדיגיטליים והשירותים הדיגיטליים בישראל. הסיפור שלנו, החזון והמחויבות לאיכות מחכים לך כאן. בוא לגלות מי עומד מאחורי החנות הדיגיטלית המובילה!
+
+### צור קשר
+https://-ed51a0de.zappy5.app/contact
+יש שאלה על מוצרים דיגיטליים, שירותים דיגיטליים או קורסים דיגיטליים למכירה אונליין? צרו קשר עכשיו ונחזור אליכם במהירות עם כל התשובות. ההצלחה הדיגיטלית שלך מתחילה בלחיצה אחת!
+
+### Products
+https://-ed51a0de.zappy5.app/products
+המוצרים שלנו - יוסי דיגטל
+
+### Cart
+https://-ed51a0de.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-ed51a0de.zappy5.app/checkout
+תשלום
+
+### Login
+https://-ed51a0de.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-ed51a0de.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-ed51a0de.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-ed51a0de.zappy5.app/product/:slug
+פרטי המוצר - יוסי דיגטל
+
+### Category
+https://-ed51a0de.zappy5.app/category/:slug
+מוצרים - יוסי דיגטל
+
+### תודה שפנית אלינו
+https://-ed51a0de.zappy5.app/thank-you
+יוסי דיגטל - תודה שפנית אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-ed51a0de.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-ed51a0de.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-ed51a0de.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About יוסי דיגטל
+An online store focused on selling digital products and services. The business operates entirely in the digital space, offering downloadable or accessible products and services to customers online.
+
+## Target Audience
+- יזמים דיגיטליים
+- חובבי טכנולוגיה
+- יוצרי קורסים מקוונים
+
+## Industry
+E-commerce / Digital Products & Services
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-ed51a0de.zappy5.app/sitemap.xml
+- Robots: https://-ed51a0de.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-ed51a0de.zappy5.app/llms-full.txt
+- Products (JSON): https://-ed51a0de.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-ed51a0de.zappy5.app/product-feed.xml
