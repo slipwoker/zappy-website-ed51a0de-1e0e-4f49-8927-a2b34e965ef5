@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://-ed51a0de.zappy5.app
+https://example.com
 חנות דיגיטלית מובילה למכירת מוצרים דיגיטליים ושירותים דיגיטליים ברשת. הורדות מיידיות, קורסים דיגיטליים למכירה אונליין ומגוון פתרונות דיגיטליים שמחכים לך. התחל להרוויח מהידע שלך עוד היום!
 
 ### שירותים
-https://-ed51a0de.zappy5.app/services
+https://example.com/services
 מחפש שירותים דיגיטליים שיקפיצו את המותג שלך קדימה? אצלנו תמצא קורסים דיגיטליים למכירה אונליין, מוצרים דיגיטליים ייחודיים ופתרונות מותאמים אישית. הצטרף עכשיו ותתחיל לצמוח!
 
 ### אודות
-https://-ed51a0de.zappy5.app/about
+https://example.com/about
 אנחנו יוסי דיגטל, מובילים בתחום המוצרים הדיגיטליים והשירותים הדיגיטליים בישראל. הסיפור שלנו, החזון והמחויבות לאיכות מחכים לך כאן. בוא לגלות מי עומד מאחורי החנות הדיגיטלית המובילה!
 
 ### צור קשר
-https://-ed51a0de.zappy5.app/contact
+https://example.com/contact
 יש שאלה על מוצרים דיגיטליים, שירותים דיגיטליים או קורסים דיגיטליים למכירה אונליין? צרו קשר עכשיו ונחזור אליכם במהירות עם כל התשובות. ההצלחה הדיגיטלית שלך מתחילה בלחיצה אחת!
 
 ### Products
-https://-ed51a0de.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - יוסי דיגטל
 
 ### Cart
-https://-ed51a0de.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-ed51a0de.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-ed51a0de.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-ed51a0de.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-ed51a0de.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-ed51a0de.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - יוסי דיגטל
 
 ### Category
-https://-ed51a0de.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - יוסי דיגטל
 
 ### תודה שפנית אלינו
-https://-ed51a0de.zappy5.app/thank-you
+https://example.com/thank-you
 יוסי דיגטל - תודה שפנית אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-ed51a0de.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-ed51a0de.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-ed51a0de.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -97,8 +97,8 @@ E-commerce / Digital Products & Services
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-ed51a0de.zappy5.app/sitemap.xml
-- Robots: https://-ed51a0de.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-ed51a0de.zappy5.app/llms-full.txt
-- Products (JSON): https://-ed51a0de.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-ed51a0de.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

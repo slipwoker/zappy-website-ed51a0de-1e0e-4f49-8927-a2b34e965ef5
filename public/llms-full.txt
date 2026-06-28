@@ -2,13 +2,13 @@
 
 An online store focused on selling digital products and services. The business operates entirely in the digital space, offering downloadable or accessible products and services to customers online.
 
-Source: https://-ed51a0de.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את עולם המוצרים הדיגיטליים — יוסי דיגטל
 
-URL: https://-ed51a0de.zappy5.app
+URL: https://example.com
 Description: חנות דיגיטלית מובילה למכירת מוצרים דיגיטליים ושירותים דיגיטליים ברשת. הורדות מיידיות, קורסים דיגיטליים למכירה אונליין ומגוון פתרונות דיגיטליים שמחכים לך. התחל להרוויח מהידע שלך עוד היום!
 
 גלה את עולם המוצרים הדיגיטליים — יוסי דיגטל
@@ -517,7 +517,7 @@ Description: חנות דיגיטלית מובילה למכירת מוצרים ד
 
 ## שדרג את העסק עם שירותים דיגיטליים מתקדמים — יוסי דיגטל
 
-URL: https://-ed51a0de.zappy5.app/services
+URL: https://example.com/services
 Description: מחפש שירותים דיגיטליים שיקפיצו את המותג שלך קדימה? אצלנו תמצא קורסים דיגיטליים למכירה אונליין, מוצרים דיגיטליים ייחודיים ופתרונות מותאמים אישית. הצטרף עכשיו ותתחיל לצמוח!
 
 שדרג את העסק עם שירותים דיגיטליים מתקדמים — יוסי דיגטל
@@ -947,7 +947,7 @@ Description: מחפש שירותים דיגיטליים שיקפיצו את המ
 
 ## הכירו את המומחים מאחורי ההצלחה הדיגיטלית — יוסי דיגטל
 
-URL: https://-ed51a0de.zappy5.app/about
+URL: https://example.com/about
 Description: אנחנו יוסי דיגטל, מובילים בתחום המוצרים הדיגיטליים והשירותים הדיגיטליים בישראל. הסיפור שלנו, החזון והמחויבות לאיכות מחכים לך כאן. בוא לגלות מי עומד מאחורי החנות הדיגיטלית המובילה!
 
 הכירו את המומחים מאחורי ההצלחה הדיגיטלית — יוסי דיגטל
@@ -1377,7 +1377,7 @@ Description: אנחנו יוסי דיגטל, מובילים בתחום המוצ�
 
 ## דברו איתנו והתחילו את המסע הדיגיטלי שלכם — יוסי דיגטל
 
-URL: https://-ed51a0de.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלה על מוצרים דיגיטליים, שירותים דיגיטליים או קורסים דיגיטליים למכירה אונליין? צרו קשר עכשיו ונחזור אליכם במהירות עם כל התשובות. ההצלחה הדיגיטלית שלך מתחילה בלחיצה אחת!
 
 דברו איתנו והתחילו את המסע הדיגיטלי שלכם — יוסי דיגטל
@@ -1780,7 +1780,7 @@ Description: יש שאלה על מוצרים דיגיטליים, שירותים 
 
 ## מוצרים
 
-URL: https://-ed51a0de.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - יוסי דיגטל
 
 מוצרים - יוסי דיגטל
@@ -2022,7 +2022,7 @@ Description: המוצרים שלנו - יוסי דיגטל
 
 ## עגלת קניות
 
-URL: https://-ed51a0de.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - יוסי דיגטל
@@ -2240,7 +2240,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-ed51a0de.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - יוסי דיגטל
@@ -2644,7 +2644,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-ed51a0de.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - יוסי דיגטל
@@ -2869,7 +2869,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-ed51a0de.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - יוסי דיגטל
@@ -3249,7 +3249,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-ed51a0de.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - יוסי דיגטל
@@ -3491,7 +3491,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-ed51a0de.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - יוסי דיגטל
@@ -3762,7 +3762,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-ed51a0de.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - יוסי דיגטל
 
 פרטי המוצר - יוסי דיגטל
@@ -3982,7 +3982,7 @@ Description: פרטי המוצר - יוסי דיגטל
 
 ## מוצרים
 
-URL: https://-ed51a0de.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - יוסי דיגטל
 
 מוצרים - יוסי דיגטל
@@ -4226,7 +4226,7 @@ Description: מוצרים - יוסי דיגטל
 
 ## מדיניות פרטיות
 
-URL: https://-ed51a0de.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4489,7 +4489,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-ed51a0de.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4761,7 +4761,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-ed51a0de.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5052,7 +5052,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפנית אלינו
 
-URL: https://-ed51a0de.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: יוסי דיגטל - תודה שפנית אלינו
 
 תודה שפנית אלינו
